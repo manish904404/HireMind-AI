@@ -1,0 +1,15 @@
+streamlit
+python-dotenv
+langchain
+langchain-community
+langchain-core
+langchain-huggingface
+langchain-groq
+sentence-transformers==2.7.0
+transformers==4.41.2
+chromadb
+pypdf
+torch==2.2.2
+torchvision==0.17.2
+torchaudio==2.2.2
+pytest
